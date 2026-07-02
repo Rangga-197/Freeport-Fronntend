@@ -7,7 +7,7 @@ const videos = [
     title: 'Kendali Jarak Jauh di Pertambangan Bawah Tanah',
     date: '19 October 2022',
     caption: 'Remote Control in Underground Mining',
-    img: 'https://images.unsplash.com/photo-1581093458791-9d09b4c2dbe4?q=80&w=600',
+    img: '/images/images.jpg',
   },
   {
     title: 'Mengawali perjalanan dari timur Indonesia',

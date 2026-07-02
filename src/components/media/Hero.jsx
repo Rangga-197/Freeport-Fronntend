@@ -4,7 +4,7 @@ export default function MediaHero() {
       <div className="absolute inset-0 flex justify-end">
         <div
           className="w-full md:w-2/3 h-full bg-cover bg-center opacity-90"
-          style={{ backgroundImage: "url('https://images.unsplash.com/photo-1578328819058-b69f3a3b0f6b?q=80&w=1600')" }}
+         style={{ backgroundImage: "url('/images/hero-sekilas.jpg')" }}
         />
         <div className="absolute inset-0 bg-gradient-to-r from-[#0d1b2a] via-[#0d1b2a]/70 to-transparent" />
       </div>

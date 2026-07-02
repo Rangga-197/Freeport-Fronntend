@@ -5,7 +5,7 @@ export default function MediaGallery() {
         <div className="relative w-56 h-72 rounded shadow-2xl overflow-hidden hover:scale-105 transition-transform duration-300 cursor-pointer">
           <div
             className="absolute inset-0 bg-cover bg-center"
-            style={{ backgroundImage: "url('https://images.unsplash.com/photo-1584036561584-b2e0e0e0d0b1?q=80&w=600')" }}
+            style={{ backgroundImage: "url('/images/gallery-covid.jpg')" }}
           />
           <div className="absolute inset-0 bg-black/40" />
           <div className="relative z-10 h-full flex flex-col justify-end p-4 text-white text-xs">
